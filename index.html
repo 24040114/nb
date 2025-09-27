@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herramientas Web Interactivas</title>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/cuadrado.css">
+    <link rel="stylesheet" href="css/calculadora.css">
+    <link rel="stylesheet" href="css/nomina.css">
+    <link rel="stylesheet" href="css/programador.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <ul>
+            <li><button onclick="mostrarSeccion('cuadrado-section')">Cuadrado</button></li>
+            <li><button onclick="mostrarSeccion('calculadora-section')">Calculadora</button></li>
+            <li><button onclick="mostrarSeccion('nomina-section')">Nómina</button></li>
+            <li><button onclick="mostrarSeccion('programador-section')">Sobre el Programador</button></li>
+            <li><button onclick="cerrarSesion()">Cerrar Sesión</button></li>
+        </ul>
+    </nav>
+
+    <!-- Sección Cuadrado -->
+    <div id="cuadrado-section" class="seccion">
+        <input type="text" id="numero" placeholder="Ingrese un número">
+        <input type="text" id="resultado" placeholder="Resultado" readonly>
+        <button type="button" onclick="Cuadrado()">Imprimir Cuadrado</button>
+    </div>
+
+    <!-- Sección Calculadora -->
+    <div id="calculadora-section" class="seccion calculator">
+        <div class="screen" id="screen">0</div>
+        <div class="keys">
+            <button onclick="appendNumber('1')">1</button>
+            <button onclick="appendNumber('2')">2</button>
+            <button onclick="appendNumber('3')">3</button>
+            <button onclick="appendNumber('4')">4</button>
+            <button onclick="appendNumber('5')">5</button>
+            <button onclick="appendNumber('6')">6</button>
+            <button onclick="appendNumber('7')">7</button>
+            <button onclick="appendNumber('8')">8</button>
+            <button onclick="appendNumber('9')">9</button>
+            <button onclick="appendNumber('0')">0</button>
+            <button onclick="clearScreen()" class="op">C</button>
+            <button onclick="backspace()" class="op">⌫</button>
+            <button onclick="appendOp('+')" class="op">+</button>
+            <button onclick="appendOp('-')" class="op">−</button>
+            <button onclick="appendOp('*')" class="op">×</button>
+            <button onclick="appendOp('/')" class="op">÷</button>
+            <button onclick="calculate()" class="equal">=</button>
+        </div>
+    </div>
+
+    <!-- Sección Nómina -->
+    <div id="nomina-section" class="seccion">
+        <h2>Registro de Nómina</h2>
+
+        <label>ID Empleado:</label>
+        <input type="text" id="idEmpleado">
+
+        <label>Nombre:</label>
+        <input type="text" id="nombre">
+
+        <label>Horas trabajadas (semana):</label>
+        <input type="number" id="horas">
+
+        <label>Costo por hora:</label>
+        <input type="number" id="costo">
+
+        <label>Horas Normales:</label>
+        <input type="number" id="horasNormales" readonly>
+
+        <label>Horas Extras:</label>
+        <input type="number" id="horasExtras" readonly>
+
+        <label>Subtotal:</label>
+        <input type="text" id="subtotal" readonly>
+
+        <label>ISPT (10%):</label>
+        <input type="text" id="ispt" readonly>
+
+        <label>Monto a Pagar:</label>
+        <input type="text" id="monto" readonly>
+
+        <div class="buttons">
+          <button class="btn btn-calc" onclick="calcular()">Calcular</button>
+          <button class="btn btn-clear" onclick="limpiar()">Limpiar</button>
+        </div>
+    </div>
+
+    <!-- Sección Sobre el Programador -->
+    <div id="programador-section" class="seccion">
+        <h2>Sobre el Programador</h2>
+        <p>
+            Soy Alondra Iridany, estudiante de Desarrollo de Software Multiplataforma. 
+            Nací el 15 de enero del 2007 en Monterrey, Nuevo León. Mis mejores amigas son Loretta, Jacky y Maggy.
+            Este es un programa interactivo con secciones de cálculo, nómina y más.
+        </p>
+        
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/navbar.js"></script>
+    <script src="js/cuadrado.js"></script>
+    <script src="js/calculadora.js"></script>
+    <script src="js/nomina.js"></script>
+    <script src="js/programador.js"></script>
+</body>
+</html>
+
+
+
+
